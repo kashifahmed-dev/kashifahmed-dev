@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Kashif Ahmed — Full-Stack &amp; Systems Developer">
+  <title>Kashif Ahmed — Full-Stack &amp; Systems Developer</title>
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="420" rx="10" />
+    </clipPath>
+
+    <pattern id="dot-matrix" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#F4F3EF" fill-opacity="0.14" />
+    </pattern>
+
+    <linearGradient id="sweep-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F3EF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F4F3EF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="scan-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F4F3EF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F4F3EF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F4F3EF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .sans {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+    }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+    @keyframes sweep {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @keyframes ping {
+      0%   { transform: scale(0.65); opacity: 0.55; }
+      70%  { transform: scale(1.7);  opacity: 0; }
+      100% { transform: scale(1.7);  opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.28; }
+    }
+    @keyframes scanY {
+      0%   { transform: translateY(42px); opacity: 0; }
+      12%  { opacity: 1; }
+      88%  { opacity: 1; }
+      100% { transform: translateY(376px); opacity: 0; }
+    }
+
+    .ring-cw {
+      transform-origin: 0px 0px;
+      animation: spinCW 54s linear infinite;
+    }
+    .ring-ccw {
+      transform-origin: 0px 0px;
+      animation: spinCCW 34s linear infinite;
+    }
+    .radar-sweep {
+      transform-origin: 0px 0px;
+      animation: sweep 9s linear infinite;
+    }
+    .ping-ring {
+      transform-origin: 0px 0px;
+      animation: ping 3.4s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+    .status-dot {
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    .scan-line {
+      animation: scanY 7.5s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ring-cw, .ring-ccw, .radar-sweep, .ping-ring, .status-dot, .scan-line {
+        animation: none;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Obsidian Canvas -->
+    <rect x="0" y="0" width="1200" height="420" fill="#0A0A0C" />
+
+    <!-- Right-side architectural dot matrix -->
+    <rect x="610" y="28" width="562" height="364" fill="url(#dot-matrix)" />
+
+    <!-- Subtle vertical scan hairline over dot matrix -->
+    <rect class="scan-line" x="610" y="0" width="562" height="1" fill="url(#scan-grad)" />
+
+    <!-- Outer drafting frame -->
+    <rect x="28" y="26" width="1144" height="368" stroke="#F4F3EF" stroke-opacity="0.32" stroke-width="1" />
+
+    <!-- Frame corner crosshairs -->
+    <g stroke="#F4F3EF" stroke-opacity="0.65" stroke-width="1">
+      <line x1="19" y1="26" x2="37" y2="26" /><line x1="28" y1="17" x2="28" y2="35" />
+      <line x1="1163" y1="26" x2="1181" y2="26" /><line x1="1172" y1="17" x2="1172" y2="35" />
+      <line x1="19" y1="394" x2="37" y2="394" /><line x1="28" y1="385" x2="28" y2="403" />
+      <line x1="1163" y1="394" x2="1181" y2="394" /><line x1="1172" y1="385" x2="1172" y2="403" />
+    </g>
+
+    <!-- Mid-edge registration ticks -->
+    <g stroke="#F4F3EF" stroke-opacity="0.24" stroke-width="1">
+      <line x1="600" y1="0" x2="600" y2="26" />
+      <line x1="0" y1="210" x2="28" y2="210" />
+      <line x1="1172" y1="210" x2="1200" y2="210" />
+    </g>
+
+    <!-- Top-right & bottom-left drafting ruler ticks -->
+    <line x1="990" y1="18" x2="1164" y2="18" stroke="#F4F3EF" stroke-opacity="0.35" stroke-width="5" stroke-dasharray="1 5" />
+    <line x1="990" y1="16" x2="1164" y2="16" stroke="#F4F3EF" stroke-opacity="0.45" stroke-width="9" stroke-dasharray="1 29" />
+    <line x1="62" y1="402" x2="236" y2="402" stroke="#F4F3EF" stroke-opacity="0.35" stroke-width="5" stroke-dasharray="1 5" />
+    <line x1="62" y1="404" x2="236" y2="404" stroke="#F4F3EF" stroke-opacity="0.45" stroke-width="9" stroke-dasharray="1 29" />
+
+    <!-- Animated Radar / Compass Schematic centered at (935, 206) -->
+    <g transform="translate(935 206)">
+      <!-- Static concentric rings -->
+      <circle cx="0" cy="0" r="136" stroke="#F4F3EF" stroke-opacity="0.28" stroke-width="1" />
+      <circle cx="0" cy="0" r="106" stroke="#F4F3EF" stroke-opacity="0.2" stroke-width="1" />
+      <circle cx="0" cy="0" r="72"  stroke="#F4F3EF" stroke-opacity="0.18" stroke-width="1" />
+      <circle cx="0" cy="0" r="34"  stroke="#F4F3EF" stroke-opacity="0.18" stroke-width="1" />
+
+      <!-- Outer quadrant dimension arcs -->
+      <path d="M 0 -158 A 158 158 0 0 1 158 0" stroke="#F4F3EF" stroke-opacity="0.24" stroke-width="1" />
+      <path d="M 0 -174 A 174 174 0 0 1 174 0" stroke="#F4F3EF" stroke-opacity="0.16" stroke-width="1" />
+
+      <!-- Primary crosshair axes -->
+      <line x1="-168" y1="0" x2="188" y2="0" stroke="#F4F3EF" stroke-opacity="0.25" stroke-width="1" />
+      <line x1="0" y1="-178" x2="0" y2="158" stroke="#F4F3EF" stroke-opacity="0.25" stroke-width="1" />
+
+      <!-- Dashed diagonal axes -->
+      <line x1="-124" y1="-124" x2="124" y2="124" stroke="#F4F3EF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 4" />
+      <line x1="124" y1="-124" x2="-124" y2="124" stroke="#F4F3EF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 4" />
+
+      <!-- Dimension brackets -->
+      <line x1="0" y1="-174" x2="174" y2="-174" stroke="#F4F3EF" stroke-opacity="0.22" stroke-width="1" />
+      <line x1="174" y1="-178" x2="174" y2="0" stroke="#F4F3EF" stroke-opacity="0.2" stroke-width="1" />
+      <polyline points="-270,-138 -216,-138 -156,-78 -156,0" stroke="#F4F3EF" stroke-opacity="0.24" stroke-width="1" fill="none" />
+
+      <!-- Slowly rotating compass degree ticks -->
+      <g class="ring-cw">
+        <circle cx="0" cy="0" r="110" stroke="#F4F3EF" stroke-opacity="0.34" stroke-width="6" stroke-dasharray="1.1 8.5" />
+        <circle cx="0" cy="0" r="110" stroke="#F4F3EF" stroke-opacity="0.52" stroke-width="12" stroke-dasharray="1.5 56.1" />
+      </g>
+
+      <!-- Counter-rotating dashed inner telemetry ring -->
+      <g class="ring-ccw">
+        <circle cx="0" cy="0" r="88" stroke="#F4F3EF" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="18 10 4 10" />
+        <circle cx="88" cy="0" r="2.2" fill="#F4F3EF" fill-opacity="0.7" />
+        <circle cx="-88" cy="0" r="2.2" fill="#F4F3EF" fill-opacity="0.45" />
+      </g>
+
+      <!-- Rotating radar sweep sector + arm -->
+      <g class="radar-sweep">
+        <path d="M 0 0 L 0 -135 A 135 135 0 0 1 95.5 -95.5 Z" fill="url(#sweep-grad)" />
+        <line x1="0" y1="0" x2="0" y2="-135" stroke="#F4F3EF" stroke-opacity="0.58" stroke-width="1" />
+        <circle cx="0" cy="-135" r="2.4" fill="#F4F3EF" fill-opacity="0.85" />
+      </g>
+
+      <!-- Pulsing target ping ring -->
+      <circle class="ping-ring" cx="0" cy="0" r="22" stroke="#F4F3EF" stroke-opacity="0.45" stroke-width="1" />
+
+      <!-- Center crosshair -->
+      <line x1="-8" y1="0" x2="8" y2="0" stroke="#F4F3EF" stroke-opacity="0.75" stroke-width="1" />
+      <line x1="0" y1="-8" x2="0" y2="8" stroke="#F4F3EF" stroke-opacity="0.75" stroke-width="1" />
+      <circle cx="0" cy="0" r="2" fill="#F4F3EF" />
+
+      <!-- Degree labels -->
+      <text x="8" y="-142" fill="#8E8D87" font-size="11" class="mono">0°</text>
+      <text x="142" y="-6" fill="#8E8D87" font-size="11" class="mono">90°</text>
+      <text x="-30" y="152" fill="#8E8D87" font-size="11" class="mono">180°</text>
+      <text x="-170" y="-6" fill="#8E8D87" font-size="11" class="mono">270°</text>
+    </g>
+
+    <!-- Top-left KA Monogram + Tag -->
+    <g transform="translate(64 56)">
+      <rect x="0" y="0" width="58" height="58" fill="#0E0E12" stroke="#F4F3EF" stroke-opacity="0.38" stroke-width="1" />
+      <rect x="6" y="6" width="46" height="46" stroke="#F4F3EF" stroke-opacity="0.22" stroke-width="1" />
+      <text x="29" y="37" text-anchor="middle" fill="#F4F3EF" font-size="24" font-weight="800" letter-spacing="-0.5" class="sans">KA</text>
+
+      <text x="74" y="23" fill="#B5B4AD" font-size="12.5" letter-spacing="2" class="mono">SYS_ENG // 2026</text>
+      <text x="74" y="42" fill="#7E7D77" font-size="10.5" letter-spacing="2.2" class="mono">MONOCHROME_V5</text>
+    </g>
+
+    <!-- Center-left Hero Typography -->
+    <text x="64" y="206" fill="#F4F3EF" font-size="64" font-weight="800" letter-spacing="-2" class="sans">Kashif Ahmed</text>
+    <text x="64" y="242" fill="#C4C3BC" font-size="20" font-weight="400" letter-spacing="0.2" class="sans">Full-Stack &amp; Systems Developer — Dehradun, IN</text>
+
+    <!-- Stack Row + Hairline -->
+    <text x="64" y="284" fill="#D8D7D0" font-size="13.5" letter-spacing="1.6" class="mono">NEXT.JS 16  ·  TYPESCRIPT  ·  C# .NET 10  ·  POSTGRESQL  ·  MCP</text>
+    <line x1="64" y1="298" x2="622" y2="298" stroke="#F4F3EF" stroke-opacity="0.24" stroke-width="1" />
+
+    <!-- Bottom Bar Divider -->
+    <line x1="64" y1="328" x2="1136" y2="328" stroke="#F4F3EF" stroke-opacity="0.22" stroke-width="1" />
+
+    <!-- Bottom-left URL -->
+    <text x="64" y="366" fill="#E8E7E2" font-size="18" letter-spacing="0.8" class="mono">kashif.is-a.dev</text>
+
+    <!-- Bottom-right Status Pill -->
+    <g transform="translate(852 341)">
+      <rect x="0" y="0" width="284" height="36" rx="18" fill="#111115" stroke="#F4F3EF" stroke-opacity="0.62" stroke-width="1" />
+      <circle class="status-dot" cx="22" cy="18" r="3.5" fill="#F4F3EF" />
+      <text x="36" y="22.5" fill="#F4F3EF" font-size="12.5" font-weight="700" letter-spacing="1.3" class="mono">OPEN FOR 2026 INTERNSHIPS</text>
+    </g>
+
+    <!-- Micro Frame Coordinates -->
+    <text x="34" y="411" fill="#7E7D77" font-size="10" letter-spacing="0.8" class="mono">0,0</text>
+    <text x="1110" y="411" fill="#7E7D77" font-size="10" letter-spacing="0.8" class="mono">1200x420</text>
+  </g>
+</svg>
