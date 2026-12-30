@@ -7,9 +7,9 @@
   <a href="https://kashif.is-a.dev">
     <img src="https://img.shields.io/badge/Portfolio-111115?style=flat-square&logo=vercel&logoColor=F4F3EF" alt="Portfolio" />
   </a>
-  <a href="https://github.com/kashifahmed-dev">
+  <!-- <a href="https://github.com/kashifahmed-dev">
     <img src="https://img.shields.io/badge/GitHub-111115?style=flat-square&logo=github&logoColor=F4F3EF" alt="GitHub" />
-  </a>
+  </a> -->
   <a href="https://nexuspcai.vercel.app">
     <img src="https://img.shields.io/badge/Nexus-111115?style=flat-square&logo=windowsterminal&logoColor=F4F3EF" alt="Nexus" />
   </a>
